@@ -1,0 +1,13 @@
+table,tr,th,td{
+    border-collapse: collapse;
+    border:2px solid black;
+}
+th{
+    color:red;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+td{
+    text-align: center;
+    padding:10px;
+}

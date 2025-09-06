@@ -1,25 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react'
+import { BrowserRouter,Routes,Route } from 'react-router-dom'
+import Create from "./Create"
+import Read from "./Read"
+import Nav from "./Nav"
+// import Sort from "./Sort"
+// import Update from "./Update"
+import { useState } from 'react'
+import UserContext from './UserContext'
 
-function App() {
+const App = () => {
+        const [array, setArray] = useState([]); // Global user data
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    <UserContext.Provider value={{ array, setArray }}>
+
+    <BrowserRouter>
+    <Nav/>
+    <Routes>
+      <Route path="/" element={<Create/>}/>
+      {/* <Route path="/Update" element={<Update/>}/> */}
+      <Route path="/Read" element={<Read/>}/>
+      {/* <Route path="/Sort" element={<Sort/>}/> */}
+    </Routes>
+    </BrowserRouter>
+    </UserContext.Provider>
+  )
 }
 
-export default App;
+export default App
