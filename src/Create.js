@@ -34,13 +34,13 @@ const Create = () => {
             UserName:*<br/><input type="text"  name="UserName" onChange={fun}  value={data.UserName} required/><br/><br/>
             Gmail:*<br/><input type="gmail" name="Gmail" onChange={fun}  value={data.Gmail} required/><br/><br/>
             Password:*<br/><input type="password" name='password' onChange={fun}  value={data.password} required/><br/><br/>
-            Gender:*<br/><input type="radio" name="Gender" value="male" checked={data.Gender==="male"} onChange={fun} />male
+            Gender:*<br/><input type="radio" name="Gender" value="male" checked={data.Gender==="male"} onChange={fun} required />male
             <input type="radio" name="Gender" value="female" checked={data.Gender==="female"} onChange={fun}/>Female
         </fieldset>
         <fieldset id="edudet">
             <legend>Education Details</legend>
            
-             College:<br/>   <select name="College" onChange={fun} value={data.College}>
+             College:<br/>   <select name="College" onChange={fun} value={data.College} required>
                     <option value="" selected disabled>Enter ur college name</option>
                     <option value="Bec">Bapatla Engineerig college</option>
                     <option value="BWEC">bapatla womens engineering college</option>
@@ -51,22 +51,22 @@ const Create = () => {
                 </select><br/>
            
   
-           Graduation:*<br/> <select name="UnderGrad" onChange={fun} value={data.UnderGrad}>
-                <option value="enter ur branch" selected disabled >enter your branch</option>
+           Graduation:*<br/> <select name="UnderGrad" onChange={fun} value={data.UnderGrad} required>
+                <option value="" selected disabled>enter your branch</option>
                 <option value="cse">Computer Science&Engineering</option>
                 <option value="ece">Electronics and communication engineering </option>
                 <option value="Eee">Electrical and eloctronic engineering</option>
                 <option value="It">Information technology</option>
             </select><br/>
-           Percentage:<input type="text" name="Percentage" onChange={fun} value={data.Percentage}/><br/>
-           12th Standard: <select name="inter" onChange={fun} value={data.inter}>
+           Percentage:<input type="text" name="Percentage" onChange={fun} value={data.Percentage} required/><br/>
+           12th Standard: <select name="inter" onChange={fun} value={data.inter} required>
             
-                <option value="choose ur option" >choose your 12th </option>
+                <option value=" " >choose your 12th </option>
                 <option value="diploma">diploma</option>
                 <option value="intermediate">Intermediate</option>
                 
             </select><br/>
-             Percentage:*<br/><input type="text" name="intperc" onChange={fun}/>
+             Percentage:*<br/><input type="text" name="intperc" onChange={fun} required/>
         </fieldset>
 
       

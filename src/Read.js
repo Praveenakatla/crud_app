@@ -24,8 +24,10 @@ const Read = () => {
   return (
     
     <div>
-        <button onClick={sortedArray}>sort</button>
+        <button onClick={sortedArray} style={{"width":"10vw","backgroundColor":"black","color":"white","margin-bottom":"20px","font-size":"40px"}}>sort</button>
+
        {array.length!==0 &&<table>
+
             <tr><th>s.no</th>
                 <th>UserName</th>
                 <th>password</th>
